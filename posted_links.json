@@ -1,14 +1,4 @@
 [
-  "https://www.liverpoolecho.co.uk/sport/football/football-news/virgil-van-dijk-details-alexander-34968965",
-  "https://www.liverpoolecho.co.uk/sport/football/football-news/jeremy-jacquet-improved-liverpool-stars-34969746",
-  "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOR1NCUVNGOXE2MmFjTnR6LWFTTGNwaVNQeXpWWWk2NExuQzdKZzdXM3F1SkFvLTllS0JpSjFYbWFLU3BtdEhGbGp2QWxHQjRsZGxnLUlGdDRqSkFQLVNqTWVNVTFxMzJmTWdMZTVENUZtMWpHN2JoMTZFOWFHRUI4R2pFSUR5YmJpS3RKajFZcld1WVJya0pRS1Bwd245VUxLNm1jcVJmOFhsV3lMU3FQSndlRDN1dUpQUmRWOUl5aTlSbVFidkRLbGtlVWVnc0ZYTFhPU2hYbjBzcXZkc1diZkRJSXF2M2RXMmJzQ2tGa2tWNFNCem5RZ1hldFI?oc=5",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZi1yRmNQSzI2SkdVOXd0YXZvUWhNczNGaFpWQkdjck5tUElIb1pQQ2NRdmRvNktSbmhyaXNaM094Zy1qVEVCQ2xIaXBRLUlNVEpyb2xlM002bzc1UUdnLUYxNGtKMHFpZXF4cC1BbVM3WDltN1JTa3pnVG1iVGVSSF9wMTBzRW1qY0xHS3JzOEE?oc=5",
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdFlnMWVFWmlaZTBab0dUbmNmS3NZMl9ScmRidWNBaHBaTml6cG1Qb3c5OElCYU1yUEhqYkY5aGhBT3Q2Nmhkam11cVo1ZzlYcDhsTXIxbG5LNlJGMmVDRC1zY2ExbzA0X0x2R3kxcE1lVUl6MHFpbGRVaVQ0cnRfemo0UndKd19hM3J4aVByUllCQQ?oc=5",
-  "https://www.liverpool.com/liverpool-fc-news/transfer-news/liverpool-nico-schlotterbeck-dortmund-transfer-34973037",
-  "https://www.liverpool.com/liverpool-fc-news/features/everton-liverpool-duncan-ferguson-merseyside-34972850",
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPN2Q3cUlMV0x1aFRNRzlGYTRtcTVQc3Q0eDc4dWhwZjdkUVdaRlh6eGlMVjRKNnFFNjE1QTVTNEhCY2VmQ0Q5LTFidVpZUENlWjFGWm9IY1VOQVBKc3NRa1Q5eEF0TFQzdDN0bHFLYmRzSlozTFU1RlE1ME1zSzZIVGF0VDJOTXBLVlBEVVBHd2Fka1QyS3pzTUxweXk1Y3FCQ1RLWks3V0d5d21fc3pKUFNEbzNOUWtoNGVFUWI3Qmp3bXBhR09zZWRmZjZ2eWlXRERvUWpsNTYxZGs?oc=5",
-  "https://www.thisisanfield.com/2026/11/victor-munoz-injury-latest-cody-gakpo-return-timeline-iraola/",
-  "https://www.thisisanfield.com/2026/11/liverpool-premier-league-running-stats-andoni-iraola-opta/",
   "https://www.thisisanfield.com/2026/11/ill-wright-liverpool-uefa-youth-league-goal-record/",
   "https://www.liverpool.com/liverpool-fc-news/features/andoni-iraola-munoz-gravenberch-everton-34974691",
   "https://www.liverpool.com/liverpool-fc-news/features/alan-shearer-florian-wirtz-isak-34975023",
@@ -248,5 +238,15 @@
   "https://www.liverpool.com/liverpool-fc-news/features/emiliano-martinez-liverpool-fans-chelsea-35016923",
   "https://www.liverpool.com/liverpool-fc-news/features/xabi-alonso-decisions-chelsea-liverpool-35016756",
   "https://www.liverpool.com/liverpool-fc-news/features/van-dijk-liverpool-chelsea-referee-35016636",
-  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdm5ISndfZXN3NDVOTWh1QVU4bGJFUUZHVk4zTHVDOFRDTjZZb19sQXZXbUlTeG56ZWhrNHY2REYwNUk4anFZVXdNMzdkWWVwRUt1ek1qMmYwTHRlVUN3OU0wVmxnT25UbUU0Q2Zwd2RNV0wyYzVLczhoSHlTV1JnTUl1TktYNURaT09nd0hBMENEcFNYb1NKNFBGdWRsa2tENDNaTUtNRmZQY2ZJbWUzOFRNSHVfMXl2ZnRGc3Vvd1VDUVNEbzA0QWZQN1RRTXNBRkMzbndLcUN1UHRSaXBrMTRjeGlvZHlHNVlaSjJENEhKLXZjMlh1cWxIWEhVdG8?oc=5"
+  "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPdm5ISndfZXN3NDVOTWh1QVU4bGJFUUZHVk4zTHVDOFRDTjZZb19sQXZXbUlTeG56ZWhrNHY2REYwNUk4anFZVXdNMzdkWWVwRUt1ek1qMmYwTHRlVUN3OU0wVmxnT25UbUU0Q2Zwd2RNV0wyYzVLczhoSHlTV1JnTUl1TktYNURaT09nd0hBMENEcFNYb1NKNFBGdWRsa2tENDNaTUtNRmZQY2ZJbWUzOFRNSHVfMXl2ZnRGc3Vvd1VDUVNEbzA0QWZQN1RRTXNBRkMzbndLcUN1UHRSaXBrMTRjeGlvZHlHNVlaSjJENEhKLXZjMlh1cWxIWEhVdG8?oc=5",
+  "https://www.thisisanfield.com/2026/12/chelsea-3-0-liverpool-media-player-ratings-review/",
+  "https://www.liverpool.com/liverpool-fc-news/features/xabi-alonso-liverpool-apology-chelsea-35017293",
+  "https://www.liverpool.com/liverpool-fc-news/features/bradley-barcola-ban-red-card-35017261",
+  "https://www.liverpool.com/liverpool-fc-news/features/schedule-liverpool-man-city-arsenal-35017088",
+  "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-refuses-give-liverpool-35015820",
+  "https://www.liverpoolecho.co.uk/sport/football/football-news/xabi-alonso-makes-liverpool-feelings-35015767",
+  "https://www.liverpoolecho.co.uk/sport/football/football-news/andoni-iraola-take-blame-chelsea-35014565",
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ3lkcS1yS1NXMC1rUlVmSWczX1dZOHRQUkQ1WDFEQnRmWFlXTTgxcWJ5aXg3bWp0ejdnLUxySjhUc2FNYlJGY1d1ZzVoS1hXSDV0dXhOWFdwTnFxaGpyTkYtTFFfV0NoYWVHeTlRZmIwUTFZd0RFWE5ES0NScWh1aVlMR0VabEMwdFlndnZVUjNXa0dF?oc=5",
+  "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeVFQNjBFTWFsa296ckwtMHBTcTUtQlgxaHdRb0pEYmJnV0MzMVFENThlNnAzbE1kZWp5Tjl1cWtaczlqelFFckpwYXRySmZHcDhQUUtSZS1jaGMwVFdLMm1wMWpIaXJaMHlFbXJTdGVUNmVUR1dLZTd6bkVOcFRJZ0IwSQ?oc=5",
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxQXzMwN1dSOEpXLTA0V0Fhd3gyUmFoemtCR3VWQnRWR1A0b3laMW1LbGFqRVJaODJSTEJVRVVQTk5Mc05GX2FHN01CbWg2QlFDY1FlSnFSc3BkeFpmR2lNWVUwamhRUHkyZXFPQUZnRHlNSk1GTXlmNGZSVTRCX1FaUGk1ajJsa2lrNWw1dEpjUTBrcXlrd3c?oc=5"
 ]
