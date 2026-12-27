@@ -1,13 +1,4 @@
 [
-  "https://www.liverpool.com/liverpool-fc-news/transfer-news/ronald-araujo-virgil-van-dijk-35087071",
-  "https://www.liverpool.com/liverpool-fc-news/features/armin-pecsi-goalkeeper-hartberg-loan-35086646",
-  "https://www.liverpool.com/liverpool-fc-news/transfer-news/romeo-lavia-chelsea-southampton-caicedo-35086352",
-  "https://www.liverpoolecho.co.uk/sport/football/football-news/trey-nyoni-now-liverpool-certainty-35086326",
-  "https://www.liverpoolecho.co.uk/sport/football/romeo-lavia-makes-liverpool-transfer-35084966",
-  "https://www.liverpoolecho.co.uk/sport/football/football-news/bradley-barcola-told-has-learn-35084521",
-  "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLXZJck9XUzlzZlBycUVJNmdkRERpSVA1TFRpU3ZJbnZ2d2lGYjZaelF6ekdWSDlua3hKVUxfeF9xTVRZU01FVkFGeXRQeEwxSG1nNEY5YmRQcGFoRjRsS3JORjBSeXdpWDFFS28tYUh0SEN2UUszNGd3R0lNMGdBLW1jLW9zVERkUHpma2lrT1lMSjhJWDJhaF9ONWNZZ3h4SXc?oc=5",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPUkY3WlVrUDFjTW9YSXdUQXNOSDdiangyNWxxUjVPRFJwVDdaWFA1UzlrYVU0VHVjdHhXWjBPNXRjbEgyaGNtalo2TUlpR3JiTlM1d3hhQkN6LVRKYWVVbzctVHl6ci1m?oc=5",
   "https://www.thisisanfield.com/2026/12/rio-ngumoha-contract-debate-should-liverpool-sell/",
   "https://www.liverpool.com/liverpool-fc-news/features/carragher-barcola-wirtz-gakpo-tottenham-35088061",
   "https://www.liverpool.com/liverpool-fc-news/features/man-city-appeal-premier-league-35087997",
@@ -248,5 +239,14 @@
   "https://www.liverpoolecho.co.uk/sport/football/football-news/dominik-szoboszlai-makes-scared-claim-35108307",
   "https://www.bbc.co.uk/news/articles/cj622wdrnpg5o?at_medium=RSS&at_campaign=rss",
   "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVW1UMWY5bk5sSGlwdEFsY1Jsa1dlNWlKaHVqbWthVENrMTZDWGNITnJPS3J1eVBRdlR3X3ZpajRmQlU0d0JjZklzVFp4U0F5emliakRCekNPS1FjN2JSbzhYYjZ4bW9qWUJTU2VjeVg2eTlUbHRHRGRjZ1ltZWxRWklTN3NWdVdvX1pUb0pDMFJqNFQzNXIyS1BoaldjcnVJbjVhdDBn?oc=5",
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUprU0E4cGdpYU1oQ2o4V1VhdHZIN1RJWTY0Wm5PdnNaQUxPX3JTYXpxRnFWWV8tLW9sTWNBRUhkZXFvN2NubUZ5S2U3YmxpdzVDS1B5LUU5OHFqLVZxeHZqU19GaWp6bVJKV1pRV1pxLTRvajBaVnVJSjZfRm84N0FTeTJKcHo5SEFmZERVMGpHSzFabUN3amhJczI4by1Td2RF?oc=5"
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTUprU0E4cGdpYU1oQ2o4V1VhdHZIN1RJWTY0Wm5PdnNaQUxPX3JTYXpxRnFWWV8tLW9sTWNBRUhkZXFvN2NubUZ5S2U3YmxpdzVDS1B5LUU5OHFqLVZxeHZqU19GaWp6bVJKV1pRV1pxLTRvajBaVnVJSjZfRm84N0FTeTJKcHo5SEFmZERVMGpHSzFabUN3amhJczI4by1Td2RF?oc=5",
+  "https://www.thisisanfield.com/2026/12/liverpool-have-1-more-goal-than-hull-but-stats-blame-players-not-iraola/",
+  "https://www.thisisanfield.com/2026/12/jayden-danns-permanent-transfer-france-germany/",
+  "https://www.empireofthekop.com/2026/12/27/fabrizio-romano-liverpool-may-face-imminent-january-exit/",
+  "https://www.liverpool.com/liverpool-fc-news/transfer-news/alejandro-garnacho-aston-villa-elliott-35110018",
+  "https://www.liverpool.com/liverpool-fc-news/features/charlie-nicholas-arsenal-transfer-move-35109533",
+  "https://www.liverpool.com/liverpool-fc-news/features/alisson-becker-joe-gomez-controversy-35109444",
+  "https://www.liverpoolecho.co.uk/sport/football/football-news/liverpool-january-transfer-decision-now-35109607",
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX09kRWNPeFBmNnc3cjFweFdEdU5sVlAzYktMNVlycVB6blpVYUJqQWttbGt1dUJKQnAtZTlMQmM3dEl3NUVyUFZkSzNrN1E2NnZENkFTaXZCcXRxMjFsR3A2dFI0TFlZMVFGY1RsRDhVV0hSMTdIb1dMVWU2UzJ5UkdwVG9TT3I3TmY1S3M1cmdZUnhGOGs1SFkwcjV5MEJN0gGmAUFVX3lxTE00anpYbkN3MEdHUkNyMUJvOHE2SGFnMjE3WkZwYzdxcGp4QWVmMUJELU96aDVMYjROYlJDVWstNTEtbkoyR1lnUkxiTmM2SFhfaTBsQXlYY3g3Ymc4c2lnWlg2TFF0Z0tUWmRkU24zcFZQV0R5UGpoM2k0OHh4elViZ1hjQU15M0cycTluNVZUVmlSS2RMRWp3MEUtako2TVVkeThWcmc?oc=5",
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQR3lHY1hhd0c3OGVXem9RX0hPOHh6ZU9KWDVPOGkwd1BoczNCVDJlRmRVMFQ2RFVidHF0T2hPdndFQW9oTF9lY2x2clZnZ294Y0U3d3B5bm55c1B0RDgzV1ZCZ0p2WXRMcV80QzQ5TnhTX2VteHItYzRIMC02ZFNVSWRVYVhxcmp3dC1hZFJOblhxNUNyRFN6OFNLeFVBb3l2U1pSNkZuYw?oc=5"
 ]
